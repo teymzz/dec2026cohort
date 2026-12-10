@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input type="text" id="sqi" class="some-field">
+    <!-- <input type="text" id="sqi2" class="some-field"> -->
+
+    <select name="" id="gender">
+        <option value="male">MALE</option>
+        <option value="female">FEMALE</option>
+        <option value="class">UNKNOWN</option>
+        <option value="furniture">CHAIR</option>
+    </select>
+
+    <button onclick="submit()">submit</button>
+
+</body>
+</html>
+
+<script>
+
+    // [] - square brackets
+    // {} - objects 
+    // () - parenthesis
+
+    let inputField = document.getElementById('sqi')
+    let selectElement = document.getElementById('gender')
+    
+    
+    function submit(){
+        
+        console.log(inputField.value); // input
+        console.log(selectElement.value); // select input
+
+        inputField.value = ''
+
+        selectElement.value = 'furniture' // female, male, class
+        
+    }
+
+</script>

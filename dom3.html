@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input type="text" id="first">
+    <select name="" id="second"></select>
+    <textarea name="" id="third"></textarea>
+
+    <div class="" id="field">
+        <span>This is a text field</span>
+    </div>
+    
+</body>
+</html>
+<script>
+
+    let textareaElement = document.getElementById('third')
+    
+    textareaElement.value = 'A text written inside'
+    
+    console.log(textareaElement.value);
+    
+    let divElement = document.getElementById('field') // div
+
+    console.log(divElement.innerHTML);
+    console.log(divElement.textContent);
+
+
+    // divElement.innerHTML = '<a href="/signup">This is a link to signup page</a>'
+    divElement.innerHTML = 'This is a text'
+    // divElement.textContent = '<a href="/signup">This is a link to signup page</a>'
+    divElement.textContent = '<a href="/signup">This is a link to signup page</a>'
+
+    
+
+</script>

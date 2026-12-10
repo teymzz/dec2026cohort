@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="firstname">
+    <input type="text" id="lastname">
+    <button onclick="submit()">SUBMIT</button>
+    <div id="output">
+        <div id="fname"></div>
+        <div id="lname"></div>
+    </div>
+</body>
+</html>
+
+<script>
+
+    function submit() {
+        let firstnameElement = document.getElementById('firstname')
+        let lastnameElement = document.getElementById('lastname')
+
+        let firstnameValue = firstnameElement.value  
+        let lastnameValue = lastnameElement.value 
+
+        console.log(firstnameValue);
+        console.log(lastnameValue);
+
+        
+        let fnameField = document.getElementById('fname')
+        let lnameField = document.getElementById('lname')
+
+
+        fnameField.innerHTML = 'Firstname: ' + firstnameValue
+        lnameField.innerHTML = 'Lastname: ' + lastnameValue
+        
+    }
+
+</script>

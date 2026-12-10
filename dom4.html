@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <div id="field1">
+        This is a boy
+    </div>
+    
+</body>
+</html>
+<script>
+
+let field1 = document.getElementById('field1')
+
+field1.innerHTML = 'This is a girl'
+
+let firstName = 'Adeola'
+
+let lastName = 'Olamide' 
+
+let fullname = firstName + " firstName " + lastName
+
+console.log(fullname); // Adeola firstName Olamide
+
+// ""
+// ''
+// ``
+
+console.log('30' + 40); // 3040
+console.log(30 + 40); // 70
+
+
+console.log('firstName lastName'); // firstName lastName
+console.log(`firstName lastName`); // firstName lastName
+console.log(`${firstName} lastName`); // Adeola lastName
+
+console.log(firstName + " " + lastName + " is a fine boy"); // Adeola Olamide (string concatenation)
+console.log(`${firstName} ${lastName} is a fine boy`); // Adeola Olamide (string interpolation)
+
+
+let fName = 'Oladayo'
+let lName = 'Akinyemi' 
+
+
+// Task: using variables fName and lName
+
+// 1: create a variable FullName1 with the expected final result : 'Akinyemi Oladayo' using string concatenation
+// 2: create a variable FullName2 with the expected final result : 'Akinyemi Oladayo' using string interpolation 
+
+
+// String concatenation. 
+let FullName1 = lName + " " + fName 
+
+console.log(FullName1);
+
+// String interpolation. 
+let FullName2 = `${lName} ${fName}` 
+
+console.log(FullName2);
+
+
+
+
+</script>
